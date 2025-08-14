@@ -28,7 +28,7 @@
     ".next/types/**/*.ts",
     "**/*.ts",
     "**/*.tsx"
-  ],
+, "src/app/blog/loading.jsx"  ],
   "exclude": [
     "node_modules"
   ]

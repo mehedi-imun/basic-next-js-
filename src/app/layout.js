@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
       >
        <Navbar/>
         {children}
-        <div className="bg-red-500">This Is A Footer</div>
+        <div className="">This Is A Footer</div>
       </body>
     </html>
   );
